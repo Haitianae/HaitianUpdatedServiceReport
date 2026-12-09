@@ -19,7 +19,7 @@ notification.config({
 
 // Keep the existing backend endpoint and request format unchanged.
 const GAS_URL =
-  "https://script.google.com/macros/s/AKfycbzUtAoHWmuy4_cnHOPFDzYjglr9GwN_zJ8TSQcQoDzIYTf7gz3MxsTlzOZEBTdBaDed3w/exec";
+  "https://script.google.com/macros/s/AKfycbxtU5tqquyN4utoSXTrpSVJm-go8mmq3ItyAUI-CDu0ThbMZQ_H-2FZ6VlUFx4ju3fObw/exec";
 
 export default function Login({ onLoginSuccess }) {
   const [form] = Form.useForm();
